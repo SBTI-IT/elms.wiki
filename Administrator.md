@@ -8,6 +8,6 @@
 
 # Leave Types
 
-## Adding a new leave Type
+## Adding a new leave type
 
-## Manage Leave Types
+## Managing leave types
