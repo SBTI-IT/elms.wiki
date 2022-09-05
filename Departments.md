@@ -1,3 +1,0 @@
-## Add Department
-
-## Manage Departments 
