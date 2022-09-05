@@ -2,12 +2,12 @@
 
 # Departments
 
-## Add Department
+## How to add a department
 
-## Manage Departments
+## Managing department details
 
 # Leave Types
 
-## Add Leave Type
+## Adding a new leave Type
 
 ## Manage Leave Types
