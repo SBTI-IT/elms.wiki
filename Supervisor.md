@@ -23,7 +23,3 @@
 ## See approved leave applications
 
 ## View non approved leaves
-
-## Next Topic
-
-[Getting Started - Supervisor](https://github.com/SBTI-IT/elms/wiki/Supervisor#getting-started)
