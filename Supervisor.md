@@ -1,16 +1,16 @@
 # Getting started
 
-## How to change your password
+# How to change your password
 
-## View and Update your profile details
+# View and Update your profile details
 
-## Change your profile details
+# Change your profile details
 
-## How to apply for leave
+# How to apply for leave
 
-## View your leave applications history
+# View your leave applications history
 
-## Leave Management
+# Leave Management
 
 ### View all leave application under your department
 
