@@ -26,7 +26,24 @@ Administrator's dashboard
 
 ![image](https://user-images.githubusercontent.com/48829302/188588343-99b113d7-d4b3-4a7b-82c5-5ae675d19370.png)
 
-## Managing department details
+## Managing departments
+
+* In the Side bar, click on **`Departments`**, then **`Manage Departments`**
+* The window in the Content pane should appear as below
+
+![manage departments](https://user-images.githubusercontent.com/48829302/188592992-d33c60cc-b108-4358-9c3e-1dfcc5b76dce.PNG)
+
+### How to edit department details
+* In the **`DEPARTMENTS INFO`** table, click on the pencil icon like to edit department:
+
+![action col -edit](https://user-images.githubusercontent.com/48829302/188596552-439c4e36-557a-4b8a-aef7-9e2e39385567.png)
+
+* The edit form in the Content Pane should appear as follows:
+* Enter the desired details and click **`CHANGE`** to effect the edit
+
+![edit department cpane](https://user-images.githubusercontent.com/48829302/188596855-149a44d1-a22e-4cf7-8844-c8cc50f1aa56.PNG)
+
+### How to delete a department
 
 # Leave Types
 
