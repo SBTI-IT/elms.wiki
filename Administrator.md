@@ -199,3 +199,6 @@ Allow the administrator to categorize the leave applications according to their 
 
 * In the Side bar, click **`Leave Management`** then click **`Not Approved Leaves`**
 
+## Next Topic
+
+[Getting Started - Employee](https://github.com/SBTI-IT/elms/wiki/Employee#getting-started)
