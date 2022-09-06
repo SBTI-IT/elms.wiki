@@ -45,7 +45,16 @@ Administrator's dashboard
 
 ### How to delete a department
 
-* Follow the instruction under [Managing departments](https://github.com/SBTI-IT/elms/wiki/Managing departments)
+* Follow the instruction under [Managing departments](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-departments)
+* Then click on the icon highlighted below: 
+
+![action col - del](https://user-images.githubusercontent.com/48829302/188598562-26605e8c-0f0f-4f2f-a02b-45331ab30fea.PNG)
+
+* The following alert window should appear: 
+
+![delete department notif](https://user-images.githubusercontent.com/48829302/188598735-858e54ca-e969-4295-91a7-899eaf6b8a88.PNG)
+
+* Then click **`OK`** to delete, or **`CANCEL`** otherwise
 
 # Leave Types
 
