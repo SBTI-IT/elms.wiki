@@ -52,17 +52,53 @@ Administrator's dashboard
 
 * The following alert window should appear: 
 
-![delete department notif](https://user-images.githubusercontent.com/48829302/188598735-858e54ca-e969-4295-91a7-899eaf6b8a88.PNG)
+![delete departm](https://user-images.githubusercontent.com/48829302/188608540-7c0dc33f-1da6-4102-aaa8-548411310976.PNG)
+
 
 * Then click **`OK`** to delete, or **`CANCEL`** otherwise
 
 # Leave Types
 
 ## Adding a new leave type
+* In the Side bar, click on **`Leave Types`**
+* Then click **`Add Leave Type`**
+* Fill in the desired details, then click **`ADD`**
+
+![add_leavetype](https://user-images.githubusercontent.com/48829302/188609000-4eeea9c1-34f1-41c4-a6c8-df7014ee125c.PNG)
 
 ## Managing leave types
 
-# Employees
+* In the Side bar, click **`Leave Types`**,
+* Then click **`Manage Leave Types`**
+![manage_leavetypes](https://user-images.githubusercontent.com/48829302/188609860-ca424942-58e4-4790-9dad-5ddf1090d72a.PNG)
+
+## Editing leave type details
+* Follow instructions regarding [Managing leave types](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-leave-types)
+* In the **`Action`** column, click the pencil icon highlighted below:
+
+![action col -edit](https://user-images.githubusercontent.com/48829302/188622074-e71d4fd3-4416-46fc-b6d7-6a4933a1c479.png)
+
+* The following window should appear in the Content pane:
+
+![edit_leavetype](https://user-images.githubusercontent.com/48829302/188622241-004bf51e-b880-4997-bcda-aba52a645dc0.PNG)
+
+* Then change the details as desired and click **`UPDATE`**
+
+## Deleting a leave type
+
+* Follow instructions regarding [Managing leave types](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-leave-types)
+* In the **`Actions`** column, click the bin icon highlighted below
+
+![action col - del](https://user-images.githubusercontent.com/48829302/188623063-13b9729f-d358-4862-af4b-c25a0ce53ab3.PNG)
+
+* The following alert window should appear
+
+![deleteleavetype notification](https://user-images.githubusercontent.com/48829302/188623143-272709d1-5f02-4252-8862-28693188bbf2.PNG)
+
+* Click **`OK`** to confirm, **`CANCEL`** otherwise
+
+
+# Employee
 
 ## How to register an employee
 
