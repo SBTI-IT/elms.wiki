@@ -1,13 +1,17 @@
 # Getting started
 
-# View and Update profile details
+# Profile
+
+## View and Update profile details
 
 ## How to update your department
 
-# Change account password
+## Change account password
 
-# How to apply for leave as an employee
+# Leaves
+
+## How to apply for leave as an employee
 
 ## View leave days remaining
 
-# View leave application history
+## View leave application history
