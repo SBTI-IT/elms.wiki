@@ -15,3 +15,7 @@
 ## View leave days remaining
 
 ## View leave application history
+
+## Next Topic
+
+[Getting Started - Quickstart](https://github.com/SBTI-IT/elms/wiki/Quickstart)
