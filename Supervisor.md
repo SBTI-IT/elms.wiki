@@ -1,21 +1,25 @@
 # Getting started
 
-# How to change your password
+# Profile
 
-# View and Update your profile details
+## How to change your password
 
-# Change your profile details
+## View and Update your profile details
 
-# How to apply for leave
+## Change your profile details
 
-# View your leave applications history
+# Leaves
+
+## How to apply for leave
+
+## View your leave applications history
 
 # Leave Management
 
-### View all leave application under your department
+## View all leave application under your department
 
-### View leaves that are yet to be approved
+## View leaves that are yet to be approved
 
-### See approved leave applications
+## See approved leave applications
 
-### View non approved leaves
+## View non approved leaves
