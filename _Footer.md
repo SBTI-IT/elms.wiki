@@ -1,1 +1,1 @@
-`Did you find this helpful? If not email us support@lms.sbtidev.com`
+`Did you find this helpful? If not email us dipolelo@softstartbti.co.za`
