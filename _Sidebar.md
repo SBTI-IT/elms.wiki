@@ -26,4 +26,4 @@
 **Supervisor's Guide**
 
 **Frequently Asked Questions**
-
+* [How to apply for leave](https://github.com/SBTI-IT/elms/wiki/How-to-apply-for-leave)
