@@ -1,11 +1,3 @@
-# How to apply for leave
-
-
-# How to view leave application status
-
-* In the Side bar, click **`Leaves`**, then click **`Leave History`**
-* In the Content Pane, see table labeled **`LEAVE HISTORY`** for all your recent leave applications
-
 # How to view leave days remaining
 
 * In the Side bar, click **`Leaves`**, then click **`Leave History`**
