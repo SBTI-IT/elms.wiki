@@ -10,7 +10,7 @@ Welcome to [Softstart BTI Leave Management System](https://www.lms.sbtidev.co.za
 * [Overview](https://github.com/SBTI-IT/elms/wiki/Overview)
 
 **Administrator's Guide**
-* [Getting Started](https://github.com/SBTI-IT/elms/wiki/Getting-started---Administrator)
+* [Getting Started (Administrator)](https://github.com/SBTI-IT/elms/wiki/Getting-started-(Administrator))
 * [How to change the administrators password](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-change-the-administrators-password)
 * [How to add a new department](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-add-a-new-department)
 * [Managing departments](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-departments)
