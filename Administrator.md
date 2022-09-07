@@ -2,7 +2,7 @@
 
 <br>
 
-> Please note that you need be logged into the system in order to perform the following functions <br>
+> Please note that you must login in order to perform the following functions <br>
 > To access the administrator's account, kindly ask the relevant technician for the username and password
 
 <br>
