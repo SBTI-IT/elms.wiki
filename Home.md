@@ -1,6 +1,6 @@
 # Leave Management System User Manual
 
-Welcome to Softstart BTI User Manual!
+Welcome to Softstart BTI LMS User Manual!
 
 This wiki is a user manual for all functions related to the [Softstart BTI Leave Management System](https://www.lms.sbtidev.co.za). <br>
 
