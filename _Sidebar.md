@@ -1,5 +1,5 @@
 **Home**
-* Overview
+* [Overview](https://github.com/SBTI-IT/elms/wiki#overview)
 
 **Administrator's Guide**
 * [Getting Started](https://github.com/SBTI-IT/elms/wiki/Administrator#getting-started)
