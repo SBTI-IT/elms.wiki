@@ -1,5 +1,11 @@
 # Getting started
 
+<br>
+
+> Please note that you need be logged into the system in order to perform the following functions <br>
+> Kindly ask the technician for the username and password to access the administrator's account
+
+<br>
 
 ![admin_desktop](https://user-images.githubusercontent.com/48829302/188580539-7c7f6d60-24d8-4090-a738-e54235d3c88e.PNG)
 
