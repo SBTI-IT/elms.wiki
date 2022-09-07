@@ -7,7 +7,7 @@
 
 ## Overview
 
-This system assumes that the organizational structure is in a hierarchical format 
+This system assumes that the organizational structure is in a hierarchical format i.e 
 
 ## Next topic
 
