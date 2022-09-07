@@ -5,7 +5,9 @@
 
 ![LMS Logo](https://user-images.githubusercontent.com/48829302/188481438-fc2e2e4d-30bb-4607-af56-07584852049a.PNG)
 
+## Overview
 
+This system assumes that the organizational structure of of a hierarchical format 
 
 ## Next topic
 
