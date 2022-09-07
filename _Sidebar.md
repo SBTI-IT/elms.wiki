@@ -1,4 +1,4 @@
-**Home**
+**Summery**
 * [Overview](https://github.com/SBTI-IT/elms/wiki#overview)
 
 **Administrator's Guide**
