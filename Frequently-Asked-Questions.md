@@ -11,6 +11,9 @@
 * Enter from-date (leave start date) and to-date (leave end date)
 * Enter Comments or description about your leave application
 * Then click on  **`Choose File`** to attach supporting documents
+
+![file attachment](https://user-images.githubusercontent.com/48829302/188850522-8fd0afe6-8f69-4661-9859-a113d4d284ac.PNG)
+
 * Click **`Apply`** to submit your application
 
 # How to view leave application status
