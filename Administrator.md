@@ -4,7 +4,7 @@
 Administrator's dashboard
 
 1. **`Navigation bar`** - Used to display user's role
-2. **`Notification bell`** - Displays number of leave applications
+2. **`Notification bell`** - Displays recent leave applications
 3. **`Content pane`** - Displays information from the database
 4. **`Side navigation bar`** - Used for navigating in the application
 
