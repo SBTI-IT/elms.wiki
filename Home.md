@@ -7,7 +7,7 @@
 
 ## Overview
 
-This system assumes that the organizational structure is in a hierarchical format i.e 
+This system assumes that the organizational structure is in a hierarchical format in order to assign privilege's for end users  i.e 
 
 ![New Wireframe 1](https://user-images.githubusercontent.com/48829302/188840820-7fd43677-e824-4376-af0f-bed8ebb12334.png)
 
