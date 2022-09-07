@@ -1,5 +1,5 @@
 **Summery**
-* [Overview](https://github.com/SBTI-IT/elms/wiki#overview)
+* [Overview](https://github.com/SBTI-IT/elms/wiki/Overview)
 
 **Administrator's Guide**
 * [Getting Started](https://github.com/SBTI-IT/elms/wiki/Getting-started---Administrator)
