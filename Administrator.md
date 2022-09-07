@@ -1,7 +1,9 @@
 # Getting started
 
-![admin_desktop](https://user-images.githubusercontent.com/48829302/188580539-7c7f6d60-24d8-4090-a738-e54235d3c88e.PNG)
+
 Administrator's dashboard
+![admin_desktop](https://user-images.githubusercontent.com/48829302/188580539-7c7f6d60-24d8-4090-a738-e54235d3c88e.PNG)
+
 
 1. **`Navigation bar`** - Used to display user's role
 2. **`Notification bell`** - Displays recent leave applications
