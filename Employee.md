@@ -18,4 +18,4 @@
 
 ## Next Topic
 
-[Getting Started - Quickstart](https://github.com/SBTI-IT/elms/wiki/Quickstart)
+[Getting Started - Quickstart](https://github.com/SBTI-IT/elms/wiki/Frequently-Asked-Questions)
