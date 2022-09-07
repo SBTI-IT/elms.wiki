@@ -26,8 +26,6 @@ Employee
 * [Managing Employees](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-employees)
 * [Updating an employee's access level and privileges](https://github.com/SBTI-IT/elms/wiki/Administrator#updating-an-employees-access-level-and-privileges)
 
-<br>
-
 Roles
 * [Create a new role](https://github.com/SBTI-IT/elms/wiki/Administrator#creating-a-new-role)
 * [Managing roles](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-roles)
