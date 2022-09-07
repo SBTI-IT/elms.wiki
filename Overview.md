@@ -5,4 +5,4 @@ This system assumes that the organizational structure is in a hierarchical forma
 
 ## Next topic
 
-[Getting started - Administrator](https://github.com/SBTI-IT/elms/wiki/Administrator)
+[Getting started - Administrator](https://github.com/SBTI-IT/elms/wiki/Getting-started-(Administrator))
