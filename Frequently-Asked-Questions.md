@@ -2,7 +2,7 @@
 **NB: Before you perform this action ensure that you have logged into the system as a Supervisor or Employee.**
 
 * In the Side bar, click **`Leaves`**, then click **`Apply Leave`**
-* Select leave type
+* Select leave type...
 
 
 ![leave type](https://user-images.githubusercontent.com/48829302/188687178-0ea1d228-361b-44c8-a457-571d2378fe11.PNG)
