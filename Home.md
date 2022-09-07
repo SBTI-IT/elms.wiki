@@ -7,7 +7,7 @@ This wiki is a user manual for all functions related to the [Softstart BTI Leave
 ![LMS Logo](https://user-images.githubusercontent.com/48829302/188481438-fc2e2e4d-30bb-4607-af56-07584852049a.PNG)
 
 **Summery**
-* [Overview](https://github.com/SBTI-IT/elms/wiki#overview)
+* [Overview](https://github.com/SBTI-IT/elms/wiki/Overview)
 
 **Administrator's Guide**
 * [Getting Started](https://github.com/SBTI-IT/elms/wiki/Getting-started---Administrator)
