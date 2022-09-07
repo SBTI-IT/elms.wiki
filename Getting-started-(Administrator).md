@@ -15,3 +15,5 @@ Administrator's dashboard
 2. **`Notification bell`** - Displays recent leave applications
 3. **`Content pane`** - Displays users information
 4. **`Side navigation bar`** - Used for navigating in the application
+
+## Next Topic
