@@ -21,6 +21,24 @@ Leave Types
 * [Editing leave type details](https://github.com/SBTI-IT/elms/wiki/Administrator#editing-leave-type-details)
 * [Deleting a leave type](https://github.com/SBTI-IT/elms/wiki/Administrator#deleting-a-leave-type)
 
+
+* [How to register an employee](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-register-an-employee)
+* [Managing Employees](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-employees)
+* [Updating an employee's access level and privileges](https://github.com/SBTI-IT/elms/wiki/Administrator#updating-an-employees-access-level-and-privileges)
+
+<br>
+
+Roles
+* [Create a new role](https://github.com/SBTI-IT/elms/wiki/Administrator#creating-a-new-role)
+* [Managing roles](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-roles)
+* [How to edit role details](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-edit-role-details)
+* [Delete a role](https://github.com/SBTI-IT/elms/wiki/Administrator#delete-a-role)
+
+<br>
+
+Leave Management
+* [Filter leaves according to status](https://github.com/SBTI-IT/elms/wiki/Administrator#leave-management)
+
 **Employee's Guide**
 
 **Supervisor's Guide**
