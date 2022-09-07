@@ -71,7 +71,7 @@ Administrator's dashboard
 ## Adding a new leave type
 * In the Side bar, click on **`Leave Types`**
 * Then click **`Add Leave Type`**
-* Fill in the desired details, then click **`ADD`**
+* Enter the new Leave Type and Description, then click **`ADD`**
 
 ![add_leavetype](https://user-images.githubusercontent.com/48829302/188609000-4eeea9c1-34f1-41c4-a6c8-df7014ee125c.PNG)
 
@@ -161,7 +161,7 @@ Administrator's dashboard
 ## Creating a new role
 * In the Side bar, click on **`Roles`**
 * Then click **`Add Role`**
-* Fill in the Role name and Description, then click **`ADD`**
+* Enter the Role name and Description, then click **`ADD`**
 
 ![addrole](https://user-images.githubusercontent.com/48829302/188679664-a675dce1-164f-4bf7-88b4-6a986f4f7d9c.PNG)
 
