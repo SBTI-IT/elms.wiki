@@ -7,7 +7,8 @@
 
 <br>
 
-![admin_desktop](https://user-images.githubusercontent.com/48829302/188580539-7c7f6d60-24d8-4090-a738-e54235d3c88e.PNG)
+![admin dash](https://user-images.githubusercontent.com/48829302/188846344-b01f0367-850b-4f1e-954f-9b791edaf522.PNG)
+
 
 Administrator's dashboard
 
