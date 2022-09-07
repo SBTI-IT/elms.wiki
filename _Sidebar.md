@@ -21,6 +21,7 @@ Leave Types
 * [Editing leave type details](https://github.com/SBTI-IT/elms/wiki/Administrator#editing-leave-type-details)
 * [Deleting a leave type](https://github.com/SBTI-IT/elms/wiki/Administrator#deleting-a-leave-type)
 
+Employee
 
 * [How to register an employee](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-register-an-employee)
 * [Managing Employees](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-employees)
