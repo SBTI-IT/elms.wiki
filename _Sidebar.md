@@ -3,7 +3,7 @@
 
 **Administrator's Guide**
 * [Getting Started (Administrator)](https://github.com/SBTI-IT/elms/wiki/Getting-started-(Administrator))
-* [How to change the administrators password](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-change-the-administrators-password)
+* [How to change the administrator's password](https://github.com/SBTI-IT/elms/wiki/How-to-change-the-administrator's-password)
 * [How to add a new department](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-add-a-new-department)
 * [Managing departments](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-departments)
 * [How to edit department details](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-edit-department-details)
