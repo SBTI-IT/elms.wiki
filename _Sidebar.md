@@ -13,7 +13,7 @@
 * [Editing leave type details](https://github.com/SBTI-IT/elms/wiki/Editing-leave-type-details)
 * [Deleting a leave type](https://github.com/SBTI-IT/elms/wiki/Administrator#deleting-a-leave-type)
 * [How to register an employee](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-register-an-employee)
-* [Managing Employees](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-employees)
+* [Managing Employees](https://github.com/SBTI-IT/elms/wiki/Managing-employees)
 * [Updating an employee's access level and privileges](https://github.com/SBTI-IT/elms/wiki/Administrator#updating-an-employees-access-level-and-privileges)
 * [Create a new role](https://github.com/SBTI-IT/elms/wiki/Administrator#creating-a-new-role)
 * [Managing roles](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-roles)
