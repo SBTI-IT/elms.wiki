@@ -10,7 +10,7 @@
 * [How to delete a department](https://github.com/SBTI-IT/elms/wiki/How-to-delete-a-department)
 * [Adding a new leave type](https://github.com/SBTI-IT/elms/wiki/Administrator#adding-a-new-leave-type)
 * [Managing leave types](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-leave-types)
-* [Editing leave type details](https://github.com/SBTI-IT/elms/wiki/Administrator#editing-leave-type-details)
+* [Editing leave type details](https://github.com/SBTI-IT/elms/wiki/Editing-leave-type-details)
 * [Deleting a leave type](https://github.com/SBTI-IT/elms/wiki/Administrator#deleting-a-leave-type)
 * [How to register an employee](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-register-an-employee)
 * [Managing Employees](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-employees)
