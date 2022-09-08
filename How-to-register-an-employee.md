@@ -18,6 +18,7 @@
 ![departments](https://user-images.githubusercontent.com/48829302/188625010-eb94d588-1bb4-499b-87dc-1d6625ad01fe.PNG)
 
 * And most important, select the employees **`Role`** in the department, this also determines their access levels and privileges on this system
-* Then click **`ADD`** to register the employee
 
 ![roles](https://user-images.githubusercontent.com/48829302/188625948-e6387b0d-df29-4517-827e-63026647ab38.PNG)
+
+* Then click **`ADD`** to register the employee
