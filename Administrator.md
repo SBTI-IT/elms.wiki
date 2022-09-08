@@ -1,11 +1,3 @@
-# Roles
-
-
-## Delete a role
-
-* Follow instructions regarding [Managing Roles](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-role)
-* In the **`Action`** column, click the bin icon
-
 # Leave Management
 Allow the administrator to categorize the leave applications according to their status
 
