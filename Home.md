@@ -1,6 +1,6 @@
 # Leave Management System User Manual
 
-Welcome to [Softstart BTI Leave Management System](https://www.lms.sbtidev.co.za) User Manual!
+Welcome to [Softstart BTI Leave Management System](https://www.lms.sbtidev.co.za) User Manual !
 
 <br>
 
