@@ -1,10 +1,4 @@
 # Roles
-
-## Managing roles
-
-* In the Side bar, click on **`Roles`**
-* Then click **`Manage Roles`**
-
 ## How to edit role details
 * Follow the instructions above
 * In the **`Action`** column, click the pencil icon as highlighted below
