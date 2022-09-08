@@ -1,4 +1,4 @@
-* Follow instructions regarding [Managing Roles](https://github.com/SBTI-IT/elms/wiki/Managing-role)
+* Follow instructions regarding [Managing Roles](https://github.com/SBTI-IT/elms/wiki/Managing-roles)
 * In the **`Action`** column, click the bin icon
 
 ![action col - del](https://user-images.githubusercontent.com/48829302/189085501-f7d8487c-1595-4678-8a70-8b2b58ab94bd.PNG)
