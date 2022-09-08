@@ -15,11 +15,11 @@
 * [How to register an employee](https://github.com/SBTI-IT/elms/wiki/How-to-register-an-employee)
 * [Managing Employees](https://github.com/SBTI-IT/elms/wiki/Managing-employees)
 * [Updating an employee's access level and privileges](https://github.com/SBTI-IT/elms/wiki/Administrator#updating-an-employees-access-level-and-privileges)
-* [Create a new role](https://github.com/SBTI-IT/elms/wiki/Administrator#creating-a-new-role)
-* [Managing roles](https://github.com/SBTI-IT/elms/wiki/Administrator#managing-roles)
-* [How to edit role details](https://github.com/SBTI-IT/elms/wiki/Administrator#how-to-edit-role-details)
-* [Delete a role](https://github.com/SBTI-IT/elms/wiki/Administrator#delete-a-role)
-* [Filter leaves according to status](https://github.com/SBTI-IT/elms/wiki/Administrator#leave-management)
+* [Create a new role](https://github.com/SBTI-IT/elms/wiki/Creating-a-new-role)
+* [Managing roles](https://github.com/SBTI-IT/elms/wiki/Managing-roles)
+* [How to edit role details](https://github.com/SBTI-IT/elms/wiki/How-to-edit-role-details)
+* [Delete a role](https://github.com/SBTI-IT/elms/wiki/Delete-a-role)
+* [Filter leaves according to status](https://github.com/SBTI-IT/elms/wiki/Leave-management)
 
 **Employee's Guide**
 
