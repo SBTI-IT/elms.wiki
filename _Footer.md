@@ -1,1 +1,1 @@
-Did you find this helpful? If not email us support@lms.sbtidev.co.za
+Did you find this helpful? If not email us support@lms.sbtidev.co.za or dipolelo@softstartbti.co.za
