@@ -1,3 +1,5 @@
+> **Kindly note that only the system administrator has the right and privilege to register a new user**
+
 * In the Side bar, click **`Employees`**
 * Then click **`Add Employee`**
 * Fill in the employees details
