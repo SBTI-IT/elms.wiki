@@ -31,12 +31,13 @@ Welcome to [Softstart BTI Leave Management System](https://www.lms.sbtidev.co.za
 
 **Supervisor's Guide**
 
-* View leave applications made by interns
-* Take action on a leave application
+* [View leave applications](https://github.com/SBTI-IT/elms/wiki/View-leave-applications)
+* [How to approve a leave application](https://github.com/SBTI-IT/elms/wiki/How-to-approve-a-leave-application)
+* [Generate reports on leave applications](https://github.com/SBTI-IT/elms/wiki/Generate-reports-on-leave-applications)
 
 **Frequently Asked Questions**
 * [How to apply for leave](https://github.com/SBTI-IT/elms/wiki/How-to-apply-for-leave)
 * [View leave application status](https://github.com/SBTI-IT/elms/wiki/How-to-view-leave-application-status)
 * [How to view leave days remaining](https://github.com/SBTI-IT/elms/wiki/How-to-view-leave-days-remaining)
-* [How to register an employee](https://github.com/SBTI-IT/elms/wiki/How-to-register-an-employee)
-* How to suspend a user
+* [How to register a user (employee)](https://github.com/SBTI-IT/elms/wiki/How-to-register-an-employee)
+* [How to suspend a user](https://github.com/SBTI-IT/elms/wiki/How-to-suspend-a-user)
