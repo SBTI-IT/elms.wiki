@@ -23,7 +23,7 @@
 
 **Supervisor's Guide**
 
-* [Getting Started (Supervisor)](https://github.com/SBTI-IT/elms/wiki/Getting-started-(Supervisor)))
+* [Getting Started (Supervisor)](https://github.com/SBTI-IT/elms/wiki/Getting-started-(Supervisor))
 * [View leave applications](https://github.com/SBTI-IT/elms/wiki/View-leave-applications)
 * [How to approve a leave application](https://github.com/SBTI-IT/elms/wiki/How-to-approve-a-leave-application)
 * [Generate reports on leave applications](https://github.com/SBTI-IT/elms/wiki/Generate-reports-on-leave-applications)
