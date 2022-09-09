@@ -32,4 +32,4 @@
 * [View leave application status](https://github.com/SBTI-IT/elms/wiki/How-to-view-leave-application-status)
 * [How to view leave days remaining](https://github.com/SBTI-IT/elms/wiki/How-to-view-leave-days-remaining)
 * [How to register a user (employee)](https://github.com/SBTI-IT/elms/wiki/How-to-register-an-employee)
-* How to suspend a user
+* [How to suspend a user](https://github.com/SBTI-IT/elms/wiki/How-to-suspend-a-user)
