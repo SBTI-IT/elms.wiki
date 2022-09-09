@@ -25,7 +25,7 @@
 
 * [View leave applications](https://github.com/SBTI-IT/elms/wiki/View-leave-applications)
 * [How to approve a leave application](https://github.com/SBTI-IT/elms/wiki/How-to-approve-a-leave-application)
-* Generate reports on leave applications
+* [Generate reports on leave applications](https://github.com/SBTI-IT/elms/wiki/Generate-reports-on-leave-applications)
 
 **Frequently Asked Questions**
 * [How to apply for leave](https://github.com/SBTI-IT/elms/wiki/How-to-apply-for-leave)
