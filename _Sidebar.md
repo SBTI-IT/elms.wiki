@@ -23,7 +23,7 @@
 
 **Supervisor's Guide**
 
-* View leave applications made by interns
+* [View leave applications](https://github.com/SBTI-IT/elms/wiki/View-leave-applications)
 * Take action on a leave application
 * Generate reports on leave applications
 
