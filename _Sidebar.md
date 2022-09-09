@@ -25,7 +25,7 @@
 
 * View leave applications made by interns
 * Take action on a leave application
-* Generate leave applications reports
+* Generate reports on leave applications
 
 **Frequently Asked Questions**
 * [How to apply for leave](https://github.com/SBTI-IT/elms/wiki/How-to-apply-for-leave)
