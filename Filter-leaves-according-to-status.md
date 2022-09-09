@@ -26,4 +26,4 @@ Allow the administrator to categorize the leave applications according to their 
 
 ## Next Topic
 
-[Getting Started - Employee](https://github.com/SBTI-IT/elms/wiki/Employee#getting-started)
+[Getting Started - Supervisor](https://github.com/SBTI-IT/elms/wiki/Getting-started-(Supervisor))
