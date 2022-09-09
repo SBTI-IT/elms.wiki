@@ -29,8 +29,6 @@ Welcome to [Softstart BTI Leave Management System](https://www.lms.sbtidev.co.za
 * [Delete a role](https://github.com/SBTI-IT/elms/wiki/Delete-a-role)
 * [Filter leaves according to status](https://github.com/SBTI-IT/elms/wiki/Filter-leaves-according-to-status)
 
-**Employee's Guide**
-
 **Supervisor's Guide**
 
 * View leave applications made by interns
