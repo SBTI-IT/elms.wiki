@@ -1,4 +1,4 @@
-> **NB: Before you perform this action ensure that you have logged into the system as a Supervisor or Employee.**
+> **Before you perform this action ensure that you have logged into the system as a Supervisor or Employee.**
 
 * In the Side bar, click **`Leaves`**, then click **`Apply Leave`**
 * Select leave type...
