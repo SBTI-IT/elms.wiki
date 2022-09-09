@@ -24,7 +24,7 @@
 **Supervisor's Guide**
 
 * [View leave applications](https://github.com/SBTI-IT/elms/wiki/View-leave-applications)
-* Take action on a leave application
+* [How to approve a leave application](https://github.com/SBTI-IT/elms/wiki/How-to-approve-a-leave-application)
 * Generate reports on leave applications
 
 **Frequently Asked Questions**
