@@ -2,6 +2,9 @@
 
 
 * In the Side bar, click **`Leaves`**, then click **`Apply Leave`**
+
+![how to apply](https://user-images.githubusercontent.com/48829302/189597846-6069b00e-c8a5-4c15-978b-cd8836c9a6f4.PNG)
+
 * Select leave type...
 
 
