@@ -5,7 +5,7 @@
 
 ![how to apply](https://user-images.githubusercontent.com/48829302/189597846-6069b00e-c8a5-4c15-978b-cd8836c9a6f4.PNG)
 
-* Select leave type...
+* Then select leave type...
 
 
 ![leave type](https://user-images.githubusercontent.com/48829302/188687178-0ea1d228-361b-44c8-a457-571d2378fe11.PNG)
