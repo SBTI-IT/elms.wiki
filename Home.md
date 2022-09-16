@@ -20,7 +20,6 @@ Welcome to [Softstart BTI Leave Management System](https://www.lms.sbtidev.co.za
 * [Managing leave types](https://github.com/SBTI-IT/elms/wiki/Managing-leave-types)
 * [Editing leave type details](https://github.com/SBTI-IT/elms/wiki/Editing-leave-type-details)
 * [Deleting a leave type](https://github.com/SBTI-IT/elms/wiki/Deleting-a-leave-type)
-* [How to register an employee](https://github.com/SBTI-IT/elms/wiki/How-to-register-an-employee)
 * [Managing Employees](https://github.com/SBTI-IT/elms/wiki/Managing-employees)
 * [Updating an employee's access level and privileges](https://github.com/SBTI-IT/elms/wiki/Updating-an-employees-access-level-and-privileges)
 * [Create a new role](https://github.com/SBTI-IT/elms/wiki/Creating-a-new-role)
@@ -37,8 +36,10 @@ Welcome to [Softstart BTI Leave Management System](https://www.lms.sbtidev.co.za
 * [Generate reports on leave applications](https://github.com/SBTI-IT/elms/wiki/Generate-reports-on-leave-applications)
 
 **Frequently Asked Questions**
+* [How to register](https://github.com/SBTI-IT/elms/wiki/How-to-register-an-employee)
 * [How to apply for leave](https://github.com/SBTI-IT/elms/wiki/How-to-apply-for-leave)
 * [View leave application status](https://github.com/SBTI-IT/elms/wiki/How-to-view-leave-application-status)
 * [How to view leave days remaining](https://github.com/SBTI-IT/elms/wiki/View-leave-days-remaining)
 * [How to register a user (employee)](https://github.com/SBTI-IT/elms/wiki/How-to-register-a-user-(employee))
 * [How to suspend a user](https://github.com/SBTI-IT/elms/wiki/How-to-suspend-a-user)
+
