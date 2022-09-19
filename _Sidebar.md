@@ -28,7 +28,7 @@
 * [Generate reports on leave applications](https://github.com/SBTI-IT/elms/wiki/Generate-reports-on-leave-applications)
 
 **Frequently Asked Questions**
-* [How to register](https://github.com/SBTI-IT/elms/wiki/How-to-register-an-employee)
+* [How to register](https://github.com/SBTI-IT/elms/wiki/How-to-register)
 * [How to apply for leave](https://github.com/SBTI-IT/elms/wiki/How-to-apply-for-leave)
 * [View leave application status](https://github.com/SBTI-IT/elms/wiki/How-to-view-leave-application-status)
 * [How to view leave days remaining](https://github.com/SBTI-IT/elms/wiki/View-leave-days-remaining)
