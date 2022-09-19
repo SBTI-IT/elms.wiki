@@ -30,7 +30,7 @@
 **Frequently Asked Questions**
 * [How to register](https://github.com/SBTI-IT/elms/wiki/How-to-register)
 * [How to apply for leave](https://github.com/SBTI-IT/elms/wiki/How-to-apply-for-leave)
-* [View leave application status](https://github.com/SBTI-IT/elms/wiki/How-to-view-leave-application-status)
+* [How to view leave application status](https://github.com/SBTI-IT/elms/wiki/How-to-view-leave-application-status)
 * [How to view leave days remaining](https://github.com/SBTI-IT/elms/wiki/View-leave-days-remaining)
 * [How to register a user (employee)](https://github.com/SBTI-IT/elms/wiki/How-to-register-a-user-(employee))
 * [How to suspend a user](https://github.com/SBTI-IT/elms/wiki/How-to-suspend-a-user)
