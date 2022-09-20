@@ -34,3 +34,4 @@
 * [How to view leave days remaining](https://github.com/SBTI-IT/elms/wiki/View-leave-days-remaining)
 * [How to register a user (employee)](https://github.com/SBTI-IT/elms/wiki/How-to-register-a-user-(employee))
 * [How to suspend a user](https://github.com/SBTI-IT/elms/wiki/How-to-suspend-a-user)
+* [How to reset your password](https://github.com/SBTI-IT/elms/wiki/How-to-reset-your-password)
