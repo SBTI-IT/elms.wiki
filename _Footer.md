@@ -1,1 +1,1 @@
-Did you find this helpful? Kindly log a ticket at support@lms.sbtidev.co.za or email dipolelo@softstartbti.co.za
+Did you find this helpful? Kindly log a ticket at support@lms.sbtidev.co.za or dipolelo@softstartbti.co.za
