@@ -11,7 +11,7 @@
 ![leave type](https://user-images.githubusercontent.com/48829302/188687178-0ea1d228-361b-44c8-a457-571d2378fe11.PNG)
 
 
-* Enter from-date (leave start date) and to-date (leave end date)
+* Enter `From Date` (leave start date) and `To Date` (leave end date)
 * Enter Comments or description about your leave application
 * Then click on  **`Choose File`** to attach supporting documents
 
