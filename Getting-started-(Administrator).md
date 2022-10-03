@@ -16,6 +16,6 @@ Administrator's dashboard
 3. **`Content pane`** - Displays users information
 4. **`Side navigation bar`** - Used for navigating in the application
 
-## Next Topic
+### Next Topic
 
 [How to change the administrator's password](https://github.com/SBTI-IT/elms/wiki/How-to-change-the-administrator's-password)
