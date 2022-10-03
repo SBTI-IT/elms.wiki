@@ -17,3 +17,5 @@ Administrator's dashboard
 4. **`Side navigation bar`** - Used for navigating in the application
 
 ## Next Topic
+
+[How to change the administrator's password](https://github.com/SBTI-IT/elms/wiki/How-to-change-the-administrator's-password)
