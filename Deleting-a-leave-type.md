@@ -7,4 +7,4 @@
 
 ![deleteleavetype notification](https://user-images.githubusercontent.com/48829302/188623143-272709d1-5f02-4252-8862-28693188bbf2.PNG)
 
-* Click **`OK`** to confirm, **`CANCEL`** otherwise
+* Click **`OK`** to confirm, **`Cancel`** otherwise
