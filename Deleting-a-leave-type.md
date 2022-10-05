@@ -1,4 +1,4 @@
-* Follow instructions regarding [Managing leave types](https://github.com/SBTI-IT/elms/wiki/Managing-leave-types)
+* Follow instructions under [Managing leave types](https://github.com/SBTI-IT/elms/wiki/Managing-leave-types)
 * In the **`Actions`** column, click the bin icon highlighted below
 
 ![action col - del](https://user-images.githubusercontent.com/48829302/188623063-13b9729f-d358-4862-af4b-c25a0ce53ab3.PNG)
