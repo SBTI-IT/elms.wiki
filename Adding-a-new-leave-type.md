@@ -1,3 +1,5 @@
+> Login as an Administrator
+
 * In the Side bar, click on **`Leave Types`**
 * Then click **`Add Leave Type`**
 * Enter the new Leave Type and Description, then click **`ADD`**
