@@ -1,4 +1,4 @@
-> Note: You need to login as an Administrator to perform this action
+> **Note: You need to login as an Administrator to perform this action**
 
 * In the Side bar, click on **`Leave Types`**
 * Then click **`Add Leave Type`**
