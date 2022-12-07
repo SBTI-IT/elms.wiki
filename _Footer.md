@@ -1,1 +1,1 @@
-Did you find this helpful? Email us at support@softstartbti.co.za
+Did you find this helpful? Email us support@softstartbti.co.za
